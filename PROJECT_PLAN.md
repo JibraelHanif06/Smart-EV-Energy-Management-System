@@ -30,19 +30,18 @@ Residential or commercial building load, excess/deficit power
 ✅ Module 6 — EV Charging Controller
 EV connection, charging power, EV state of charge, pause/start logic
 
-🟡 Module 7 — Energy Allocation Algorithm
+✅ Module 7 — Priority Algorithm
 Prioritize facility load, reserve battery, EV charging, battery top-up, grid export
 
-Module 8 — Grid and Demand Management
-Grid import/export, peak-demand limits, demand response
+Module 8 - Grid Management
 
-Module 9 — Wi-Fi Web Dashboard
-Live monitoring and browser controls
-
-Module 10 — Hardware Interface
+Module 9 — OLED Menu System
 Buttons, RGB status LED, relay, temperature/fault simulation
 
-Module 11 — Final Integration and Testing
+Module 10 — Wi-Fi Dashboard
+Live monitoring and browser controls
+
+Module 11 — System Configuration
 Combine all subsystems, test operating scenarios, improve code organization
 
 Module 12 — PCB and Portfolio Documentation
