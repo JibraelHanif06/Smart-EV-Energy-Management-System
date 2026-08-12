@@ -1,0 +1,23 @@
+Module 7 – Priority-Based Energy Allocation
+Objective
+
+Transition the EMS from fixed decision logic to a configurable priority-based controller that prepares the system for advanced grid and emergency management.
+
+Features:
+Replaced hardcoded battery reserve values with configurable variables.
+Added configurable battery reserve and critical battery thresholds.
+Introduced emergency mode framework.
+Added grid management variables for future import/export logic.
+Established configurable energy allocation architecture.
+Engineering Decisions:
+Battery reserve is now a configurable operating parameter.
+Battery reserve is treated as a normal operating target, not a permanent limit.
+During emergencies, the controller will prioritize essential loads over battery reserve.
+Every load has a priority.
+Every watt has a destination.
+Concepts Learned:
+Configurable controller parameters
+Priority-based decision making
+Controller architecture
+Normal vs. emergency operating philosophy
+Designing for future scalability
