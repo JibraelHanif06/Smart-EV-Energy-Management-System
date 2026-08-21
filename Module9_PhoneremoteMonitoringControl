@@ -1,0 +1,18 @@
+           IEMS
+            ⇅
+           Wi-Fi
+            ⇅
+          PHONE
+
+IEMS → Phone
+✓ Solar power
+✓ Facility load
+✓ Battery SOC
+✓ EV SOC
+✓ System status
+✓ Grid power
+✓ Auto-refresh
+
+Phone → IEMS
+✓ EV OFF
+✓ EV ON
