@@ -82,7 +82,7 @@ datasheets/
 - [x] Battery simulation
 - [x] Solar simulation
 - [x] EV charging algorithm
-- [ ] Wi-Fi dashboard
+- [x] Wi-Fi dashboard
 - [ ] PCB design
 - [ ] Final prototype
 
